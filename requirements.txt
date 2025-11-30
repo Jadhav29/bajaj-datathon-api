@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+pytesseract
+Pillow
+opencv-python-headless
+requests
